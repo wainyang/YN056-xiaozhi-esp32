@@ -1,0 +1,25 @@
+name: Build YN056 Firmware
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: espressif/idf:release-v6.1
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Build yeniu-yn056 firmware
+        run: |
+          python3 scripts/build.py yeniu-yn056 --language zh-CN --zip
+
+      - name: Upload firmware artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: yeniu-yn056-firmware
+          path: releases/*.zip
