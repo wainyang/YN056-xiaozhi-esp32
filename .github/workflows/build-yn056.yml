@@ -15,7 +15,9 @@ jobs:
           submodules: recursive
 
       - name: Build yeniu-yn056 firmware
+        shell: bash
         run: |
+          source /opt/esp/idf/export.sh
           python3 scripts/build.py yeniu-yn056 --language zh-CN --zip
 
       - name: Upload firmware artifact
