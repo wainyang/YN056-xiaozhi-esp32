@@ -1,5 +1,7 @@
 # An MCP-based Chatbot
 
+YN056-小智带外壳，自动编译最新固件
+
 (English | [中文](README_zh.md) | [日本語](README_ja.md))
 
 ## Introduction
