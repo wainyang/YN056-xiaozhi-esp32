@@ -1,0 +1,13 @@
+{
+    "type": "yeniu-yn056",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "yeniu-yn056",
+            "sdkconfig_append": [
+                "CONFIG_SPIRAM_MODE_OCT=y",
+                "CONFIG_USE_DEVICE_AEC=y"
+            ]
+        }
+    ]
+}
